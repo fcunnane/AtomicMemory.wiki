@@ -121,21 +121,20 @@ AtomicMemory/
 │   ├── Atomic1024Bank.sof            # Clean 1024-cell bitstream (no SignalTap – fastest flash)
 │   ├── SignalTap.sof                 # Instrumented build with auto-running demo
 │   ├── SignalTap.stp                 # Preconfigured SignalTap: open → Run → perfect collapse
-│   ├── program_clean.bat             # Windows/macOS one-click flash (clean)
-│   ├── program_clean.sh              # Linux one-click flash (clean)
+│   ├── program_clean.bat             # Windows/macOS one-click flash (clean build)
+│   ├── program_clean.sh              # Linux one-click flash (clean build)
 │   ├── program_signaltap.bat         # Windows one-click flash (SignalTap demo)
 │   ├── program_signaltap.sh          # Linux/macOS one-click flash (SignalTap demo)
 │   └── README_FPGA.md                # (Optional) FPGA usage & flashing guide
 │
 ├── tcl/
-│   └── (scripts...)                  # Optional System Console TCL scripts for automated tests
+│   └── (scripts...)                  # Optional System Console TCL scripts for automated testing
 │
 ├── images/
-│   └── collapse_event.png            # One-cycle disclose+destroy waveform (SignalTap figure)
+│   └── collapse_event.png            # One-cycle disclose+destroy waveform (from TechRxiv paper)
 │
 ├── LICENSE.md                        # Non-Commercial Research License
-├── README.md                         # Project overview, usage, and licensing
-
+└── README.md                         # Project overview, usage, and licensing
 
 ⸻
 
