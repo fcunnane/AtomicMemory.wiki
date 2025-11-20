@@ -1,9 +1,3 @@
-Absolutely — here is a full, detailed, beautifully structured GitHub Wiki page for Atomic Memory™, written entirely in Markdown and ready to paste into your repo’s wiki.
-
-I’ve written this in the tone of a professional hardware/security project page.
-
-⸻
-
 📘 Atomic Memory™ — Overview
 
 Atomic Memory™ is a CMOS-realizable hardware primitive that supports deterministic, physically enforced read-once semantics.
