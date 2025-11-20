@@ -3,7 +3,7 @@
 Atomic Memory™ is a CMOS-realizable hardware primitive that supports deterministic, physically enforced read-once semantics.
 The first authorized read both reveals the stored value and irreversibly destroys it within the same timing event — a classical analogue of a measurement–collapse operation implemented entirely in standard cell logic.
 
-This repository provides research-grade RTL, reproducible demos, and FPGA prototypes aligned with the paper:
+This [repository](https://github.com/fcunnane/AtomicMemory) provides research-grade RTL, reproducible demos, and FPGA prototypes aligned with the paper:
 
 “Atomic Memory™: Deterministic Read-Once CMOS for Ephemeral Key Protection in Post-Quantum Security”
 (TechRxiv preprint, 2025)
@@ -96,7 +96,7 @@ Options include:
 
 🧪 FPGA Implementation
 
-A reference implementation is provided for:
+A [reference implementation](https://github.com/fcunnane/AtomicMemory) is provided for:
 
 Intel DE-10 (Cyclone V 5CSEBA6U23I7)
 	•	1024 atomic cells
