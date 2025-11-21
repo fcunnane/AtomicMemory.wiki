@@ -168,10 +168,10 @@ This GitHub repository is provided under a:
 
 For internal engineering evaluation, a 60-day Evaluation License is available:
 
-👉 [60-Day Evaluation License](https://franciscunnane.gumroad.com/l/AtomicMemory)
+👉Ask about a 60-day evaluation license!
 
 Commercial licensing inquiries:
-📩 info@qsymbolic.com
+📩 frank@qsymbolic.com
 
 ⸻
 
